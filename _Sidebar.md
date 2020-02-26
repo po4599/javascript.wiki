@@ -1,5 +1,5 @@
 List of functions
 
-[Rectangle](wiki/rect(x1,y1,x2,y2))
+[Rectangle rect()](wiki/rect())
 
-**[Markdown Cheatsheet](wiki/Markdown-Cheat-Sheet)**
+[Markdown Cheatsheet](wiki/Markdown-Cheat-Sheet)
