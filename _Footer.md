@@ -1,0 +1,1 @@
+All content copyright P. Odryna. All rights reserved.
