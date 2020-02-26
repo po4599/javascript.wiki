@@ -1,3 +1,3 @@
 List of functions
 
-**[Markdown Cheatsheet](wiki/Markdown-Here-Cheatsheet)**
+**[Markdown Cheatsheet](wiki/Markdown-Cheat-Sheet)**
